@@ -1,0 +1,5 @@
+This is a test file for the file copying program.
+It contains multiple lines of text to test the file copying functionality.
+Line 3: Testing with various content.
+Line 4: This should be copied exactly.
+Line 5: End of test file.
